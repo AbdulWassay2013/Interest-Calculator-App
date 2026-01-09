@@ -1,0 +1,27 @@
+from tkinter import *
+root = Tk()
+root.title("Interest Calculator App")
+root.geometry("250x250")
+l = Label(root,text = "Please Enter The Principal Amount" )
+e = Entry(root)
+l2 = Label(root,text = "Please Enter The Rate of Interest" )
+e2 = Entry(root)
+l3 = Label(root,text = "Please Enter The Time Period" )
+e3 = Entry(root,)
+l.pack()
+e.pack()
+l2.pack()
+e2.pack()
+l3.pack()
+e3.pack()
+def calculate():
+    p = int(e.get())
+    r = int(e2.get()) / 100
+    t = int(e3.get())
+    result = p*r*t
+    result_label = Label(root,text = "Simple Interest:")
+    result_label.pack()
+    result_label.config(text = f"Simple Interest: {result}")
+b = Button(root,text = "Calculate",command = calculate)
+b.pack()
+root.mainloop()
